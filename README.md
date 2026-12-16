@@ -1,6 +1,6 @@
 # zig-smart-band
 
-A Linux command-line tool written in Zig 0.17.0 for Xiaomi Smart Band battery
+A Linux command-line tool written in Zig 0.17.1 for Xiaomi Smart Band battery
 and device information, plus authenticated notifications from scripts.
 It can also synchronize the band's clock with the computer.
 
@@ -13,7 +13,7 @@ third-party Zig packages, development headers, or phone app are needed at runtim
 - Linux, a powered Bluetooth adapter, and the BlueZ service.
 - Access to the system D-Bus and BlueZ as your regular user.
 - The system `libsystemd.so.0`, libc, and `libcrypto.so.3` runtimes.
-- Zig 0.17.0, matching `.zigversion`, to build.
+- Zig 0.17.1, matching `.zigversion`, to build.
 
 ## Build and run
 

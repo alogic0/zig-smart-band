@@ -39,7 +39,7 @@ node --test band-apps/sleep-today/tests/*.test.cjs
 
 The output is `zig-out/band-apps/sleep-today.bin`, a device app ZIP containing
 JavaScript, `app.json`, and a Dialog-chip RGB565 icon. `pack.zig` builds it using
-Zig 0.17.0 and its standard library, including manifest generation, JavaScript
+Zig 0.17.1 and its standard library, including manifest generation, JavaScript
 bundling, icon generation, CRCs, and both ZIP directories. The app itself runs
 JavaScript on the band. No Python, npm, or external ZIP tools are needed to build.
 
